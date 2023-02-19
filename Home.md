@@ -20,4 +20,21 @@ Returns true if ````kname```` is pressed, else returns false. It's case insensiv
 ### clear
 Parameters:
 
-_None_
+````[color]````
+
+It's called automaticcaly before the update callback, but can be used mannually to clear to a different color.
+
+### axisX
+Parameters:
+
+_none_
+
+Returns -1 if a player that can move with arrow keys and wasd should move to the left, 1 if it should move to right and 0 if it shoudn't move on x axis
+
+### axisY
+Parameters:
+
+_none_
+
+Returns -1 if a player that can move with arrow keys and wasd should move to up, 1 if it should move to down and 0 if it shoudn't move on y axis
+
